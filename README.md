@@ -1,8 +1,13 @@
-# BIGSip
+<p align="center">
+  <img src="assets/logo.png" width="220">
+</p>
+
+<p align="center">
+  <i>Sip just the BIGSdb data you need.</i>
+</p>
+
 
 ## 📌 Description
-
-**Sip just the BIGSdb data you need.**
 
 BIGSip downloads data from BIGSdb databases hosted by:
 
