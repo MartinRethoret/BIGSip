@@ -1,6 +1,20 @@
-<p align="center">
-  <img src="assets/logo.png" width="220">
-</p>
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="assets/logo_dark.png"
+    >
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="assets/logo_light.png"
+    >
+    <img
+      alt="BIGSip logo"
+      src="assets/logo_light.png"
+      width="300"
+    >
+  </picture>
+</div>
 
 <p align="center">
   <i>Sip just the BIGSdb data you need.</i>
